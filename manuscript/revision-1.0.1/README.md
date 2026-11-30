@@ -13,8 +13,9 @@ with a Liberty preparation label. It is not an official Liberty class or evidenc
 of acceptance. Keep each matching article/supplement pair together for PDF links.
 
 The original v1.0.0 PDFs remain in the parent directory and at
-https://doi.org/10.5281/zenodo.24518392 . This new revision has not been deposited
-at that DOI or submitted by the correction task. The existing release tag is
+https://doi.org/10.5281/zenodo.24518392 . This revision uses reserved DOI
+https://doi.org/10.5281/zenodo.24686671 in an unpublished Zenodo draft.
+The concept DOI is https://doi.org/10.5281/zenodo.24518391 . The existing release tag is
 unchanged. See [the public claim index](../../docs/CLAIM_MAP.md).
 
 Fresh public-checkout numerical replay remains outstanding because Linux.vm was
