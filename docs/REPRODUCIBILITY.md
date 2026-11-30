@@ -42,6 +42,13 @@ retain their original dates and hashes. No interval producer was rerun for this
 GitHub import. A fresh dependency installation, new architecture and full numerical
 replay of this public projection have not been qualified by the packaging checks.
 
+## Current claim navigation
+
+Use [CLAIM_MAP.md](CLAIM_MAP.md) for current article/supplement claims, public
+records and replay stages. Paths printed in revision 1.0.1 are relative to this
+repository root. The saved illustration profile data are public; their original
+generator is not included in the supported numerical replay interface.
+
 ## Historical archives
 
 `data/raw/` contains all imported native-result directories, including failed and

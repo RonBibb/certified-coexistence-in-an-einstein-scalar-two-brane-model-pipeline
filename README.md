@@ -13,11 +13,16 @@ by Ronald Bibb, Liberty University. This is the companion to
 
 These are author preprint **v1.0.0**, dated 24 November 2026, not peer-reviewed or
 accepted papers. The `JMP` filename prefix denotes a prospective journal target.
-The article and supplement share reserved DOI
-[10.5281/zenodo.24518392](https://doi.org/10.5281/zenodo.24518392); the Zenodo record
-is prepared as a draft, and the DOI resolves after the author publishes it.
+The article and supplement are published as a preprint at
+[10.5281/zenodo.24518392](https://doi.org/10.5281/zenodo.24518392).
+This archival publication is separate from journal submission or peer review.
 The immutable release tag is `paper-a-companion-preprint-v1.0.0`.
 See [release notes](docs/PREPRINT_v1.0.0.md). No numerical algorithms or inputs changed.
+
+The [current claim-to-evidence index](docs/CLAIM_MAP.md) supplies public paths
+and stage commands. [Revision 1.0.1 and the Liberty edition](manuscript/revision-1.0.1/)
+contain editorial and reproduction-navigation corrections; the published Zenodo
+v1.0.0 PDFs and release tag are unchanged.
 
 ## Start with the lightweight checks
 
