@@ -3283,7 +3283,7 @@
       "sha256": "3f91237058e43f6f880a816964ea1662ee97cafcf0b9f5c3c1dbaebba006e43a"
     },
     {
-      "source": "output/pdf/JMP_coexistence_supplement.pdf",
+      "source": "output/pdf/SI.pdf",
       "public_path": "manuscript/JMP_coexistence_supplement.pdf",
       "sha256": "d239d5fdb176771fbdaa61588b0e5b944710a4a9b96436ebb9d4cd80e208e431"
     },
@@ -3301,6 +3301,11 @@
       "source": "SUBMISSION_VERSION.json",
       "public_path": "docs/provenance/IMPORTED_SUBMISSION_VERSION.json",
       "sha256": "c1ecf47ae76ade47a4671e49bca6ba0351c0925d26dc18c16cdc5703fd489074"
+    },
+    {
+      "source": "output/pdf/SI.pdf",
+      "public_path": "manuscript/SI.pdf",
+      "sha256": "d239d5fdb176771fbdaa61588b0e5b944710a4a9b96436ebb9d4cd80e208e431"
     }
   ],
   "date": "2026-12-08"
