@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "hash_host": "native Linux",
   "files": [
     {
@@ -3280,12 +3280,12 @@
     {
       "source": "output/pdf/JMP_coexistence_article.pdf",
       "public_path": "manuscript/JMP_coexistence_article.pdf",
-      "sha256": "a6a24385f6845be52d02adc20ce2c292b73af0d2013fe613a68606d2b5f41d6f"
+      "sha256": "3f91237058e43f6f880a816964ea1662ee97cafcf0b9f5c3c1dbaebba006e43a"
     },
     {
       "source": "output/pdf/JMP_coexistence_supplement.pdf",
       "public_path": "manuscript/JMP_coexistence_supplement.pdf",
-      "sha256": "b46fc977f8ee06db9e9f75f70d2e4a63d1b2bb53d9325dbae02622cb873eae44"
+      "sha256": "d239d5fdb176771fbdaa61588b0e5b944710a4a9b96436ebb9d4cd80e208e431"
     },
     {
       "source": "ACCESSIBILITY.txt",
@@ -3302,5 +3302,6 @@
       "public_path": "docs/provenance/IMPORTED_SUBMISSION_VERSION.json",
       "sha256": "c1ecf47ae76ade47a4671e49bca6ba0351c0925d26dc18c16cdc5703fd489074"
     }
-  ]
+  ],
+  "date": "2026-12-08"
 }

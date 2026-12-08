@@ -34,3 +34,7 @@ The v1.0.0 tag updates the generated PDFs and publication metadata. Its import
 manifest maps those current copies to their current private sources. The initial
 import and original manifests remain in Git history; numerical sources and records
 retain their original bytes. This change does not create a new scientific replay.
+
+## Version 1.1.0
+
+The new public projection is mapped in `releases/v1.1.0/PROVENANCE.json`. Frozen scientific packets retain their original members, hashes, prospective protocols and adverse outcomes. Working mailboxes, active resource administration, internal manuscript reviews and editable sources remain private. Saved-record verification on macOS is not native numerical regeneration. Current PDFs cite reserved DOI 10.5281/zenodo.24976540 and Paper A DOI 10.5281/zenodo.24942888.

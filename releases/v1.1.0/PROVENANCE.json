@@ -1,0 +1,105 @@
+{
+  "version": "1.1.0",
+  "date": "2026-12-08",
+  "doi": "10.5281/zenodo.24976540",
+  "paper_a_doi": "10.5281/zenodo.24942888",
+  "imports": [
+    {
+      "public_path": "releases/v1.1.0/Alt_text.txt",
+      "private_source": "Alt_text.txt",
+      "sha256": "db08330607caaaf10104f888d0d556d1132ffa254801840d0608782f666ec30d"
+    },
+    {
+      "public_path": "releases/v1.1.0/tools/verify_connection_records.py",
+      "private_source": "tools/verify_connection_records.py",
+      "sha256": "a37cfa7f191eb47b9c5f44dafa46f4948af458ab7f3b92d267a6cb5e8f98efdf"
+    },
+    {
+      "public_path": "releases/v1.1.0/tools/plot_extended_results.py",
+      "private_source": "tools/plot_extended_results.py",
+      "sha256": "3a963b5840545bcb9c8bd81be0df9c8342815feb2737c7a5c71a66314b55b61f"
+    },
+    {
+      "public_path": "releases/v1.1.0/tools/verify_extended_records.py",
+      "private_source": "tools/verify_extended_records.py",
+      "sha256": "cf5463c54d7c26c65b74f0422d27bcbcd76d1ea8d051eea80f10c58baa311000"
+    },
+    {
+      "public_path": "releases/v1.1.0/tools/plot_connection_fold.py",
+      "private_source": "tools/plot_connection_fold.py",
+      "sha256": "1b123e2456fa124b7779ef2be56365fc54bb0ec0c8d895e98c47029429f6559f"
+    },
+    {
+      "public_path": "releases/v1.1.0/figures/fold_envelopes.png",
+      "private_source": "figures/fold_envelopes.png",
+      "sha256": "fe54954c2554a84ff79ec803eed1b13508a7569e41b77ec91941abb8230ac283"
+    },
+    {
+      "public_path": "releases/v1.1.0/figures/fold_envelopes.pdf",
+      "private_source": "figures/fold_envelopes.pdf",
+      "sha256": "a07ba4a5c3939d8305a0960be23387be8c628760e2302f1d6786e4588a7e0f57"
+    },
+    {
+      "public_path": "releases/v1.1.0/figures/homogeneous_evolution.pdf",
+      "private_source": "figures/homogeneous_evolution.pdf",
+      "sha256": "3dac6b1a2b2b2144f6ec33ab8b9037e10b1c547b4a18f663ff0805abd4086d53"
+    },
+    {
+      "public_path": "releases/v1.1.0/figures/whole_slab_residuals.pdf",
+      "private_source": "figures/whole_slab_residuals.pdf",
+      "sha256": "f9ee62e7721684d73b49b57b089f349d0f764c130d0a0c07026f5c5fc9dfbb05"
+    },
+    {
+      "public_path": "releases/v1.1.0/figures/fixed_action_pair.png",
+      "private_source": "figures/fixed_action_pair.png",
+      "sha256": "ad8e14d4a1f4ed9b58e14cbf763f1698fd1c51656ababbfee1bb31e9d744afab"
+    },
+    {
+      "public_path": "releases/v1.1.0/figures/whole_slab_residuals.png",
+      "private_source": "figures/whole_slab_residuals.png",
+      "sha256": "f5380290e802285e557b8cedfe88ddb520667ae79ca18a2dcc88abfe3623baca"
+    },
+    {
+      "public_path": "releases/v1.1.0/figures/fixed_action_pair.pdf",
+      "private_source": "figures/fixed_action_pair.pdf",
+      "sha256": "3064c9b02f14cc70b3b063d69ece51ec9e90a3fd388c943506f1f64e27ea02cc"
+    },
+    {
+      "public_path": "releases/v1.1.0/figures/proof_structure.pdf",
+      "private_source": "figures/proof_structure.pdf",
+      "sha256": "b4bd243893a5772dfd33705a0efe76ddb0698d6e473f91de76f4f275e189d8b7"
+    },
+    {
+      "public_path": "releases/v1.1.0/figures/background_comparison.pdf",
+      "private_source": "figures/background_comparison.pdf",
+      "sha256": "6d38559065d595415c0cd6a370f3f91beaab3618673300addb88878494100d1e"
+    },
+    {
+      "public_path": "releases/v1.1.0/figures/proof_structure.png",
+      "private_source": "figures/proof_structure.png",
+      "sha256": "261c29b92f553ec9125c6b4af1ccf33e54438f7efcd0fd8083e60c246a5bd599"
+    },
+    {
+      "public_path": "releases/v1.1.0/figures/background_comparison.png",
+      "private_source": "figures/background_comparison.png",
+      "sha256": "4561920a5ac19616ae187964b7ecd74230e9e050d3bc2a880c4af4751b680b54"
+    },
+    {
+      "public_path": "releases/v1.1.0/figures/fixed_action_roots.pdf",
+      "private_source": "figures/fixed_action_roots.pdf",
+      "sha256": "bd6bd16d0a3ef837e049193c252388ae44fddd04b0b7c7e005ddecfa4e16302f"
+    },
+    {
+      "public_path": "releases/v1.1.0/data/extended_evidence.zip",
+      "private_source": "data/extended_evidence.zip",
+      "sha256": "f670020a1a9f9d0b3dc1245336b176392db78f957ce0eded1c2677a2a5742260"
+    },
+    {
+      "public_path": "releases/v1.1.0/data/PAIR_FOLD_CONNECTION_REVIEW.zip",
+      "private_source": "data/PAIR_FOLD_CONNECTION_REVIEW.zip",
+      "sha256": "d72f08c5d7748c311b1c5413e19dcab78b4e384a50b56df9fca42b66190b92d1"
+    }
+  ],
+  "projection": "Generated PDFs, figure assets, frozen scientific evidence packets, and package-relative saved-record verifiers. Prespecified scientific protocols and adverse records remain inside immutable evidence packets; active job administration, mailboxes, editable manuscripts and anonymous reading PDFs are excluded.",
+  "numerical_regeneration_performed": false
+}
