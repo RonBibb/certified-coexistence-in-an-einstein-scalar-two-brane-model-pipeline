@@ -40,3 +40,7 @@ retain their original bytes. This change does not create a new scientific replay
 The new public projection is mapped in `releases/v1.1.0/PROVENANCE.json`. Frozen scientific packets retain their original members, hashes, prospective protocols and adverse outcomes. Working mailboxes, active resource administration, internal manuscript reviews and editable sources remain private. Saved-record verification on macOS is not native numerical regeneration. Current PDFs cite reserved DOI 10.5281/zenodo.24976540 and Paper A DOI 10.5281/zenodo.24942888.
 
 The author published Zenodo version 1.1.0 on 8 December 2026. Its DOI is active: 10.5281/zenodo.24976540. The published record pins commit fe57c9cabebdb9cd04e6c5c737733732660b0415 (tag paper-a-companion-preprint-v1.1.0); subsequent commits correct only the SI import-source mapping and publication-status documentation. Scientific records and PDF bytes are unchanged.
+
+## Disclosure revision 1.1.1
+
+Current PDF DOI: 10.5281/zenodo.24977875 (reserved). The author-directed AI disclosure is revised, with model provenance in releases/v1.1.1/AI_TOOL_PROVENANCE.json copied from private data/AI_TOOL_PROVENANCE.json. Scientific evidence packets and all proof/equation blocks are unchanged. This does not rerun a producer or claim external peer review.

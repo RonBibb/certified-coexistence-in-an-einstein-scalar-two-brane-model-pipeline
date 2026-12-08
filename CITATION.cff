@@ -6,7 +6,7 @@ authors:
   - family-names: Bibb
     given-names: Ronald
     orcid: "https://orcid.org/0009-0004-1153-2464"
-version: 1.1.0
+version: 1.1.1
 date-released: 2026-12-08
 repository-code: "https://github.com/RonBibb/certified-coexistence-in-an-einstein-scalar-two-brane-model-pipeline"
 preferred-citation:
@@ -17,6 +17,6 @@ preferred-citation:
       given-names: Ronald
       orcid: "https://orcid.org/0009-0004-1153-2464"
   year: 2026
-  doi: "10.5281/zenodo.24976540"
-  url: "https://doi.org/10.5281/zenodo.24976540"
-  notes: "Author preprint, version 1.1.0; not peer reviewed. Published on Zenodo on 8 December 2026."
+  doi: "10.5281/zenodo.24977875"
+  url: "https://doi.org/10.5281/zenodo.24977875"
+  notes: "Author preprint, version 1.1.1; not peer reviewed. DOI reserved pending author publication."

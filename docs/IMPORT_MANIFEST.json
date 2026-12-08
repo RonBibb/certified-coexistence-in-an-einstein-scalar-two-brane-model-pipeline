@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "hash_host": "native Linux",
   "files": [
     {
@@ -3280,12 +3280,12 @@
     {
       "source": "output/pdf/JMP_coexistence_article.pdf",
       "public_path": "manuscript/JMP_coexistence_article.pdf",
-      "sha256": "3f91237058e43f6f880a816964ea1662ee97cafcf0b9f5c3c1dbaebba006e43a"
+      "sha256": "31c38fecee76ef00b62d850d880f301cd9c5955b0abae20b6407217ee5297ae4"
     },
     {
       "source": "output/pdf/SI.pdf",
       "public_path": "manuscript/JMP_coexistence_supplement.pdf",
-      "sha256": "d239d5fdb176771fbdaa61588b0e5b944710a4a9b96436ebb9d4cd80e208e431"
+      "sha256": "6429e087db604a5c00dda0ac35eb3cbc6f5e65d061450f119a9e4b6cb6e4a553"
     },
     {
       "source": "ACCESSIBILITY.txt",
@@ -3305,7 +3305,12 @@
     {
       "source": "output/pdf/SI.pdf",
       "public_path": "manuscript/SI.pdf",
-      "sha256": "d239d5fdb176771fbdaa61588b0e5b944710a4a9b96436ebb9d4cd80e208e431"
+      "sha256": "6429e087db604a5c00dda0ac35eb3cbc6f5e65d061450f119a9e4b6cb6e4a553"
+    },
+    {
+      "source": "data/AI_TOOL_PROVENANCE.json",
+      "public_path": "releases/v1.1.1/AI_TOOL_PROVENANCE.json",
+      "sha256": "d64e2b73ef2a9ac0b0d41daadd97869aa3c0ae28c7a407d1413e50765d8764bb"
     }
   ],
   "date": "2026-12-08"

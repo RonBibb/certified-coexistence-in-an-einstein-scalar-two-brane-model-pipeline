@@ -1,8 +1,8 @@
 # An action-slope criterion for the scalar Morse index of Einstein–scalar two-brane equilibria
 
-Author preprint **1.1.0**, 8 December 2026. Ronald Bibb, Liberty University.
+Author preprint **1.1.1**, 8 December 2026. Ronald Bibb, Liberty University.
 Prepared for Journal of Mathematical Physics; not submitted to JMP and not peer reviewed.
-Zenodo version DOI: [**10.5281/zenodo.24976540**](https://doi.org/10.5281/zenodo.24976540), published by the author on 8 December 2026.
+Zenodo version DOI: [**10.5281/zenodo.24977875**](https://doi.org/10.5281/zenodo.24977875), reserved for the author’s disclosure revision.
 Concept DOI: 10.5281/zenodo.24518391.
 Related Paper A: [version 1.1.0](https://doi.org/10.5281/zenodo.24942888), verified as its latest published version on 8 December 2026.
 
@@ -24,3 +24,5 @@ python3 tools/verify_extended_records.py
 ```
 
 The first command verifies package/import identities. The last two audit saved records using Python's standard library; they do not integrate an ODE. Plot regeneration uses NumPy and Matplotlib. See [rights](RIGHTS.md) for code/data permissions; the Zenodo preprint retains CC BY 4.0.
+
+Version 1.1.1 changes the AI disclosure and release identifiers only. See [disclosure provenance](releases/v1.1.1/README.md). Scientific evidence and checks remain under releases/v1.1.0/. The prior version is published at https://doi.org/10.5281/zenodo.24976540.

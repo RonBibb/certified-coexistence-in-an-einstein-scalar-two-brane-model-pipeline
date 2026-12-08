@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-08",
+  "scope": "Disclosure provenance; no model output is itself a numerical certificate",
+  "author_statement": "The author used OpenAI Codex (OpenAI) and Claude (Anthropic) as research tools under his direction. Following specifications the author set, they helped draft candidate derivations, implement and run the symbolic and interval-arithmetic checks, and prepare the text. The author chose the problem, the action and the claims to be tested, and set the acceptance criteria for every calculation. He reviewed the resulting arguments and accepted or rejected them. The reported conclusions are supported by the mathematical arguments presented in the article and supplement and, where computational evidence is required, by reproducible symbolic, interval-arithmetic or floating-point calculations. Their inputs, acceptance criteria and outputs are preserved in the reproducibility archive. Language-model output alone is not treated as evidence for a reported claim. Recorded OpenAI model identifiers include GPT-6.2 Sol and GPT-6.2 Astra. Model versions used are recorded in the archive where available; identifiers for some early sessions were not retained. The floating-point evolutions are reported separately from the interval-certified stationary results. The author takes full responsibility for the content.",
+  "tools": [
+    {
+      "tool": "OpenAI Codex",
+      "manufacturer": "OpenAI",
+      "model": "gpt-6.2-sol",
+      "task": "Repaired oscillator initial-data derivation, implementation and diagnostic checks",
+      "source": "research/20261208T014745Z_SOL_OSCILLATOR_DATA_REPAIR_2H/RUN_CONFIG.json",
+      "source_sha256": "406ce9b48c5f85f032be47707f3c04c12ce3f1e46cb81e9717dde70364548e51"
+    },
+    {
+      "tool": "OpenAI Codex",
+      "manufacturer": "OpenAI",
+      "model": "gpt-6.2-astra",
+      "task": "Internal manuscript and extension-record checking; not external human peer review",
+      "source": "reviews/20261208T030102Z_FOUR_RESULTS_INTEGRATION_FINAL_REVIEW/REVIEW_RUN.json",
+      "source_sha256": "af2201df563484853c5c2a9e8043be3c4aa7a9478240541d766db549527d4936"
+    },
+    {
+      "tool": "Claude",
+      "manufacturer": "Anthropic",
+      "model": null,
+      "task": "Candidate derivations, code, computational checks and drafting",
+      "limitation": "Exact model identifiers for some historical sessions were not retained; no identifier inferred."
+    }
+  ],
+  "acceptance": "The author confirms choosing the problem, action, claims and calculation acceptance criteria, and reviewing and accepting or rejecting the resulting arguments.",
+  "scientific_changes": false
+}

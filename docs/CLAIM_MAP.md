@@ -1,6 +1,6 @@
 # Current claim-to-evidence index
 
-Updated 8 December 2026 for version 1.1.0, DOI 10.5281/zenodo.24976540.
+Updated 8 December 2026 for version 1.1.1, DOI 10.5281/zenodo.24977875.
 Paper A is cited at its published version DOI 10.5281/zenodo.24942888.
 
 The current article and supplement are `manuscript/JMP_coexistence_article.pdf` and `manuscript/SI.pdf`.
