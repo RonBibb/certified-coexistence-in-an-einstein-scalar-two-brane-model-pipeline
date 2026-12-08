@@ -2,7 +2,7 @@
 
 Author preprint **1.1.0**, 8 December 2026. Ronald Bibb, Liberty University.
 Prepared for Journal of Mathematical Physics; not submitted to JMP and not peer reviewed.
-Zenodo version DOI: **10.5281/zenodo.24976540** (reserved; activates on publication).
+Zenodo version DOI: [**10.5281/zenodo.24976540**](https://doi.org/10.5281/zenodo.24976540), published by the author on 8 December 2026.
 Concept DOI: 10.5281/zenodo.24518391.
 Related Paper A: [version 1.1.0](https://doi.org/10.5281/zenodo.24942888), verified as its latest published version on 8 December 2026.
 
